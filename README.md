@@ -29,7 +29,7 @@ Coaches can manage athletes, publish content, sell programs, analyze athlete pro
 - **Realtime Communication:** Laravel Reverb
 - **Architecture:** Service-based architecture
 - **UI:** Livewire components
-- **Database:** MySQL / PostgreSQL
+- **Database:** MySQL
 - **Build Tool:** Vite
 - **SEO:** SEO-friendly public pages and blog structure
 
